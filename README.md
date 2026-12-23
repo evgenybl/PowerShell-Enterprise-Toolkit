@@ -281,4 +281,4 @@ The scripts were written with AI-assisted workflows (Claude, GitHub Copilot). Th
 
 **Evgeny Blekhman** · [LinkedIn](https://www.linkedin.com/in/evgeny-blekhman/) · [GitHub](https://github.com/evgenybl)
 
-AI & Automation Specialist. Practical AI training, workshops, business automation and integrations.
+AI Implementation & Automation Specialist. Practical AI training, workshops, business automation and integrations.
